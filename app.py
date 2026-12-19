@@ -16,7 +16,7 @@ MATKUL = "Visualisasi Data"
 KAMPUS = "UIN SALATIGA"
 
 SUMBER_URL = "https://www.kaggle.com/datasets/gregorut/videogamesales"
-DATA_PATH = Path(__file__).parent / "data" / "vgsales_clean.csv"
+DATA_PATH = next((p for p in [Path(__file__).parent / "vgsales_clean.csv", Path(__file__).parent / "data" / "vgsales_clean.csv"] if p.exists()), Path(__file__).parent / "vgsales_clean.csv")
 
 # Palet ungu pastel
 INK = "#3B2F63"        
